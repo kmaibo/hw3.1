@@ -5,10 +5,8 @@ import org.junit.jupiter.api.Test;
 import org.skypro.examQuestion.ExamQuestion.model.Question;
 import org.skypro.examQuestion.ExamQuestion.repository.InMemoryQuestionRepository;
 import org.skypro.examQuestion.ExamQuestion.repository.QuestionRepository;
-import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;
-import java.util.Random;
 
 import static org.junit.jupiter.api.Assertions.*;
 
