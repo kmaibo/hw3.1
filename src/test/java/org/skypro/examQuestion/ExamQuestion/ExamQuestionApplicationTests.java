@@ -9,5 +9,4 @@ class ExamQuestionApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-
 }
