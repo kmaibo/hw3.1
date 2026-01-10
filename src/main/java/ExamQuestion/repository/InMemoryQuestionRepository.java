@@ -1,6 +1,6 @@
-package org.skypro.examQuestion.ExamQuestion.repository;
+package ExamQuestion.repository;
 
-import org.skypro.examQuestion.ExamQuestion.model.Question;
+import ExamQuestion.model.Question;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,10 +1,10 @@
-package org.skypro.examQuestion.ExamQuestion.service;
+package ExamQuestion.service;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.skypro.examQuestion.ExamQuestion.model.Question;
-import org.skypro.examQuestion.ExamQuestion.repository.InMemoryQuestionRepository;
-import org.skypro.examQuestion.ExamQuestion.repository.QuestionRepository;
+import ExamQuestion.model.Question;
+import ExamQuestion.repository.InMemoryQuestionRepository;
+import ExamQuestion.repository.QuestionRepository;
 import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;
@@ -33,11 +33,11 @@ public class ExaminerServiceImplTest {
     @Test
     void testGetQuestionsSuccess() {
         List<Question> questions = examinerService.getQuestion(2);
-        assertEquals(2, questions.size());
+        Assertions.assertEquals(2, questions.size());
     }
 
     @Test
     void testGetQuestionsTooMany() {
-        assertThrows(ResponseStatusException.class, () -> examinerService.getQuestion(10));
+        Assertions.assertThrows(ResponseStatusException.class, () -> examinerService.getQuestion(10));
     }
 }

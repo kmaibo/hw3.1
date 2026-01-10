@@ -1,7 +1,7 @@
-package org.skypro.examQuestion.ExamQuestion.controller;
+package ExamQuestion.controller;
 
-import org.skypro.examQuestion.ExamQuestion.model.Question;
-import org.skypro.examQuestion.ExamQuestion.service.ExaminerService;
+import ExamQuestion.model.Question;
+import ExamQuestion.service.ExaminerService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;

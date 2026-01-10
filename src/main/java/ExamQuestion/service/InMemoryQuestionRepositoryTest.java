@@ -1,9 +1,9 @@
-package org.skypro.examQuestion.ExamQuestion.service;
+package ExamQuestion.service;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.skypro.examQuestion.ExamQuestion.model.Question;
-import org.skypro.examQuestion.ExamQuestion.repository.InMemoryQuestionRepository;
+import ExamQuestion.model.Question;
+import ExamQuestion.repository.InMemoryQuestionRepository;
 
 import java.util.List;
 

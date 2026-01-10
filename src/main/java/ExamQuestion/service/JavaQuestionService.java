@@ -1,19 +1,22 @@
-package org.skypro.examQuestion.ExamQuestion.service;
+package ExamQuestion.service;
 
-import org.skypro.examQuestion.ExamQuestion.model.Question;
-import org.skypro.examQuestion.ExamQuestion.repository.QuestionRepository;
+import ExamQuestion.model.Question;
+import ExamQuestion.repository.QuestionRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 import java.util.Random;
 
-public class MathQuestionService implements QuestionService {
+@Service
+public class JavaQuestionService implements QuestionService {
 
     private final QuestionRepository repository;
     private final Random random = new Random();
 
-    public MathQuestionService(QuestionRepository repository) {
+    public JavaQuestionService(QuestionRepository repository) {
         this.repository = repository;
     }
+
 
     @Override
     public void add(Question question) {
@@ -34,7 +37,7 @@ public class MathQuestionService implements QuestionService {
     public Question getRandomQuestion() {
         List<Question> all = repository.getAll();
         if (all.isEmpty()) {
-            throw new IllegalStateException("No Math questions available");
+            throw new IllegalStateException("No Java questions available");
         }
         int index = random.nextInt(all.size());
         return all.get(index);
