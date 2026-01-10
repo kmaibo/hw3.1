@@ -1,4 +1,4 @@
-package org.skypro.examQuestion.ExamQuestion.model;
+package ExamQuestion.model;
 
 import java.util.Objects;
 

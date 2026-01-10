@@ -1,16 +1,14 @@
-package org.skypro.examQuestion.ExamQuestion.service;
+package ExamQuestion.service;
 
+import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.skypro.examQuestion.ExamQuestion.model.Question;
-import org.skypro.examQuestion.ExamQuestion.repository.InMemoryQuestionRepository;
-import org.skypro.examQuestion.ExamQuestion.repository.QuestionRepository;
-import org.springframework.web.server.ResponseStatusException;
+import ExamQuestion.model.Question;
+import ExamQuestion.repository.InMemoryQuestionRepository;
+import ExamQuestion.repository.QuestionRepository;
 
 import java.util.List;
-import java.util.Random;
 
-import static org.junit.jupiter.api.Assertions.*;
 
 public class JavaQuestionServiceTest {
 
@@ -27,19 +25,19 @@ public class JavaQuestionServiceTest {
     @Test
     void testAddAndGet() {
         List<Question> questions = service.getAll();
-        assertEquals(2, questions.size());
+        Assertions.assertEquals(2, questions.size());
     }
 
     @Test
     void testRemove() {
         service.remove(new Question("Q1", "A1"));
-        assertEquals(1, service.getAll().size());
+        Assertions.assertEquals(1, service.getAll().size());
     }
 
     @Test
     void testGetRandomQuestion() {
         Question random = service.getRandomQuestion();
-        assertNotNull(random);
-        assertTrue(service.getAll().contains(random));
+        Assertions.assertNotNull(random);
+        Assertions.assertTrue(service.getAll().contains(random));
     }
 }
